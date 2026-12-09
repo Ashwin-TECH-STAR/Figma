@@ -1,5 +1,5 @@
 # Ex08 Event Registration Web Application
-## Date:4/12/26
+## Date:26/11/26
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
